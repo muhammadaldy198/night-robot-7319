@@ -213,6 +213,21 @@ def nightrobot_scene():
         x = 118 + k*37; y = 490 + 10 * math.sin(k*1.2)
         line(x, 482, x, y, 2, INK, 180)
         ellipse(x, y+6, 7, 7, GOLD); ellipse(x, y+6, 14, 14, GOLD, 60)
+    # price tags under the tiny robots
+    for wx in (128, 372):
+        rrect(wx+28, 634, 44, 20, 6, GOLD)
+        text("5", wx+50, 638, 2.2, INK)
+    # gear emblems on the brick corners
+    for gx, gy in [(122, 664), (478, 664)]:
+        for k in range(8):
+            t = k * math.pi / 4
+            line(gx, gy, gx + 20*math.cos(t), gy + 20*math.sin(t), 9, GOLD)
+        ellipse(gx, gy, 15, 15, GOLD); ellipse(gx, gy, 7, 7, BRICK)
+    # heart-shaped steam from the roof antenna
+    for hx, hy, s in [(356, 96, 1.0), (392, 66, 0.75), (420, 42, 0.55)]:
+        ellipse(hx-9*s, hy, 10*s, 10*s, CORAL, 200)
+        ellipse(hx+9*s, hy, 10*s, 10*s, CORAL, 200)
+        poly([(hx-17*s, hy+4*s), (hx+17*s, hy+4*s), (hx, hy+26*s)], CORAL, 200)
     planter(96, 688); planter(504, 688)
     line(516, 486, 516, 516, 4, INK)
     rrect(470, 516, 92, 40, 10, GOLD); text("OPEN", 516, 526, 3.4, INK)
