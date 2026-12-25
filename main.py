@@ -186,6 +186,8 @@ def nightrobot_scene():
         rrect(262 + k*16, 238, 10, 16, 4, METALL)
     ellipse(214, 236, 15, 10, CORAL, 190)
     ellipse(386, 236, 15, 10, CORAL, 190)
+    # neon glow behind the sign board
+    rrect(64, 318, 472, 134, 34, GOLD, 55)
     sign(300, 326, "NOBODY'S", "ROBOT SHOP", 452)
     # striped awning over the whole storefront
     for k in range(12):
